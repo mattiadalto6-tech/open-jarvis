@@ -22,6 +22,9 @@ jobs:
       - name: Configura Android SDK
         uses: android-actions/setup-android@v3
 
+      - name: Accetta licenze Android
+        run: yes | sdkmanager --licenses
+
       - name: Installa SDK 34
         run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
 
